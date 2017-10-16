@@ -1,0 +1,1 @@
+[1] http://www.bogotobogo.com/python/python_fncs_map_filter_reduce.php
